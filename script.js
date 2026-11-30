@@ -304,10 +304,14 @@ const targetData = [
   ["Science, Research & Academia", "Research Assistant", "first-job", "Research design, writing, analysis, ethics"],
 ].map(([industry, role, stage, evidence]) => ({ industry, role, stage, evidence }));
 
-const marketUpdated = "27 Nov 2026";
+const marketUpdated = "30 Nov 2026";
 
 const featuredOpenings = [
+  ["Operations Intern", "Libeara", "Supply Chain, Logistics & Operations", "internship", "https://sg.indeed.com/viewjob?jk=865f1078000d1a39", "on 25 Nov 2026", "Indeed Singapore"],
+  ["Intern, Data Analytics", "SG Enable Ltd", "Technology, AI & Data", "internship", "https://sg.indeed.com/viewjob?jk=0f90195c641636b8", "on 24 Nov 2026", "Indeed Singapore"],
   ["AI Solutions & Automation Intern", "MSIG Asia Pte. Ltd.", "Technology, AI & Data", "internship", "https://sg.jobstreet.com/job/96064654", "on 24 Nov 2026", "JobStreet SG"],
+  ["HR Interns (A Levels / Diploma)", "Recruit Express Pte Ltd", "Human Resources, Admin & Education", "internship", "https://www.mycareersfuture.gov.sg/job/admin/hr-interns-dailytrainingprovided-recruit-express-47292b23742ecf3bc057b0209685de7f", "on 23 Nov 2026; closes 23 Dec 2026", "MyCareersFuture"],
+  ["Data Analyst Intern (Reporting & Insights)", "Singtel", "Technology, AI & Data", "internship", "https://sg.indeed.com/viewjob?jk=73d10db9d8b9b820", "on 20 Nov 2026", "Indeed Singapore"],
   ["Summer 2027 Intern - AI Research", "Informatica S.E.A. Pte Ltd", "Technology, AI & Data", "internship", "https://sg.jobstreet.com/job/96001342", "on 20 Nov 2026", "JobStreet SG"],
   ["Mechanical Engineering Intern", "Jacobs", "Engineering, Semiconductor & Manufacturing", "internship", "https://sg.indeed.com/viewjob?jk=a4229abeb48f213e", "on a current listing indexed 20 Nov 2026; applications close 28 Feb 2027", "Indeed Singapore"],
   ["Intern - Industrial Engineer", "Micron Semiconductor Asia Operations Pte Ltd", "Engineering, Semiconductor & Manufacturing", "internship", "https://sg.jobstreet.com/job/96001624", "on 20 Nov 2026", "JobStreet SG"],
@@ -319,7 +323,6 @@ const featuredOpenings = [
   ["Intern, Sustainability", "Singapore Life Ltd.", "Energy, Utilities & Sustainability", "internship", "https://sg.indeed.com/viewjob?jk=61c39ef7ef13ae4a", "on a current listing updated 11 Nov 2026", "Indeed Singapore"],
   ["Intern, Finance Operations", "Singapore Life Ltd.", "Banking, Finance, Insurance & Accounting", "internship", "https://sg.indeed.com/viewjob?jk=345dca89cb8a8be6", "on a current listing updated 10 Nov 2026", "Indeed Singapore"],
   ["Tax - Tax Reimagined | Off-Cycle Internship (Jan 2027 to Jun 2027)", "KPMG", "Banking, Finance, Insurance & Accounting", "internship", "https://sg.indeed.com/viewjob?jk=a3e8dd2ac1e9ef01", "on a current listing opened 4 Nov 2026", "Indeed Singapore"],
-  ["IKEA Singapore - Human Resource & Admin Intern (6months Contract)", "Ikano Retail", "Human Resources, Admin & Education", "internship", "https://jobs.smartrecruiters.com/IkanoRetail/744000156496580-ikea-singapore-human-resource-admin-intern", "on a current company listing; apply by 30 Nov 2026", "IKEA Careers"],
   ["REFASH_Social Media Creative Intern_Jan 2027", "Carousell Group", "Design, Media & Communications", "internship", "https://jobs.smartrecruiters.com/CarousellGroup/744000152581609-refash-social-media-creative-intern-jan-2027", "on a current company listing for a Jan 2027 start", "Carousell Careers"],
   ["Business Analyst Intern, SEA", "Benefit Cosmetics (LVMH)", "Retail, FMCG & E-Commerce", "internship", "https://jobs.smartrecruiters.com/LVMH2/744000152861180-business-analyst-intern-sea", "on a current company listing for Dec 2026/Jan 2027 to Jun 2027", "LVMH Careers"],
   ["Algorithm Engineer – AIGC Post-Training (2027 Graduate)", "Shopee Singapore Private Limited", "Technology, AI & Data", "first-job", "https://sg.jobstreet.com/job/96066957", "on 25 Nov 2026", "JobStreet SG"],
@@ -336,14 +339,14 @@ const featuredOpenings = [
   ["Financial Markets (Sales) Graduate Programme Singapore 2027", "Standard Chartered Bank", "Banking, Finance, Insurance & Accounting", "first-job", "https://jobs.standardchartered.com/job/Singapore-Financial-Markets-%28Sales%29-Graduate-Programme-Singapore-2027/60453-en_GB/", "on 11 Nov 2026; closes 31 Dec 2026", "Standard Chartered Careers"],
   ["AML Operation Analyst Graduate (Global Payment) - 2027 Start", "ByteDance Pte. Ltd.", "Banking, Finance, Insurance & Accounting", "first-job", "https://sg.jobstreet.com/job/95806468", "on 11 Nov 2026", "JobStreet SG"],
   ["2027 Singapore S&T Graduate", "Standard Chartered Bank", "Professional Services, Consulting & Advisory", "first-job", "https://sg.indeed.com/viewjob?jk=7e30ff436c712c41", "on a current listing opened 10 Nov 2026; closes 31 Jan 2027", "Indeed Singapore"],
-  ["Explore Programme - Graduate Associate 2027", "KPMG", "Professional Services, Consulting & Advisory", "first-job", "https://sg.indeed.com/viewjob?jk=0fc85fd1390ceeea", "on a current listing opened 9 Nov 2026", "Indeed Singapore"],
+  ["Consulting, Customer Transformation (Business Analyst) | Graduate Associate 2027", "KPMG", "Professional Services, Consulting & Advisory", "first-job", "https://sg.indeed.com/viewjob?jk=3d56ee60a1af4e58", "on a current listing opened 8 Nov 2026", "Indeed Singapore"],
 ].map(([title, company, industry, stage, url, posted, source]) => ({
   title,
   company,
   industry,
   stage,
   source,
-  checked: "27 Nov 2026",
+  checked: "30 Nov 2026",
   posted,
   url,
 }));
