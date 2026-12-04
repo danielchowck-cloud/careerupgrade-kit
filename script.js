@@ -304,9 +304,18 @@ const targetData = [
   ["Science, Research & Academia", "Research Assistant", "first-job", "Research design, writing, analysis, ethics"],
 ].map(([industry, role, stage, evidence]) => ({ industry, role, stage, evidence }));
 
-const marketUpdated = "30 Nov 2026";
+const marketUpdated = "4 Dec 2026";
 
 const featuredOpenings = [
+  ["Finance Intern", "Singtel", "Banking, Finance, Insurance & Accounting", "internship", "https://sg.indeed.com/viewjob?jk=097753e197cda4a9", "on 3 Dec 2026", "Indeed Singapore"],
+  ["Intern (Marketing Data Analyst)", "Straits Interactive Pte. Ltd.", "Marketing, Sales & Business", "internship", "https://sg.indeed.com/viewjob?jk=3972d99877cd3c91", "on 2 Dec 2026", "Indeed Singapore"],
+  ["Summer Internship 2027 - Strategic Program Office", "Income Insurance Limited", "Professional Services, Consulting & Advisory", "internship", "https://sg.jobstreet.com/job/96229068", "on 2 Dec 2026", "JobStreet SG"],
+  ["Creative Marketing Intern", "Knoxx Pte Ltd", "Marketing, Sales & Business", "internship", "https://sg.indeed.com/viewjob?jk=80fc027cff3f5126", "on 1 Dec 2026", "Indeed Singapore"],
+  ["Accounting & Tax Intern", "U Ventures Pte. Ltd.", "Banking, Finance, Insurance & Accounting", "internship", "https://sg.indeed.com/viewjob?jk=f28f4379b6064c31", "on 1 Dec 2026", "Indeed Singapore"],
+  ["[Keppel Internship Programme 2027] Intern, Enterprise IT (May - Aug 2027)", "Keppel Management Ltd.", "Technology, AI & Data", "internship", "https://sg.jobstreet.com/job/96194739", "on 1 Dec 2026", "JobStreet SG"],
+  ["[Keppel Internship Programme 2027] Intern, DHCS O&M (June - Dec 2027)", "Keppel Management Ltd.", "Energy, Utilities & Sustainability", "internship", "https://sg.jobstreet.com/job/96194876", "on 1 Dec 2026", "JobStreet SG"],
+  ["Marketing Intern (Social Media & Content Creation)", "Curate Kitchen Pte. Ltd.", "Marketing, Sales & Business", "internship", "https://www.mycareersfuture.gov.sg/job/advertising/marketing-intern-curate-kitchen-a9f15ccf32389a91336739557b6a34c9", "on 30 Nov 2026; closes 30 Dec 2026", "MyCareersFuture"],
+  ["HR Internship (Orchard, Training Provided) #HTJ", "Recruit Express Pte Ltd", "Human Resources, Admin & Education", "internship", "https://www.mycareersfuture.gov.sg/job/admin/hr-internship-htj-recruit-express-90286869354cde56d094da714de900ae", "on 30 Nov 2026; closes 30 Dec 2026", "MyCareersFuture"],
   ["Operations Intern", "Libeara", "Supply Chain, Logistics & Operations", "internship", "https://sg.indeed.com/viewjob?jk=865f1078000d1a39", "on 25 Nov 2026", "Indeed Singapore"],
   ["Intern, Data Analytics", "SG Enable Ltd", "Technology, AI & Data", "internship", "https://sg.indeed.com/viewjob?jk=0f90195c641636b8", "on 24 Nov 2026", "Indeed Singapore"],
   ["AI Solutions & Automation Intern", "MSIG Asia Pte. Ltd.", "Technology, AI & Data", "internship", "https://sg.jobstreet.com/job/96064654", "on 24 Nov 2026", "JobStreet SG"],
@@ -325,12 +334,15 @@ const featuredOpenings = [
   ["Tax - Tax Reimagined | Off-Cycle Internship (Jan 2027 to Jun 2027)", "KPMG", "Banking, Finance, Insurance & Accounting", "internship", "https://sg.indeed.com/viewjob?jk=a3e8dd2ac1e9ef01", "on a current listing opened 4 Nov 2026", "Indeed Singapore"],
   ["REFASH_Social Media Creative Intern_Jan 2027", "Carousell Group", "Design, Media & Communications", "internship", "https://jobs.smartrecruiters.com/CarousellGroup/744000152581609-refash-social-media-creative-intern-jan-2027", "on a current company listing for a Jan 2027 start", "Carousell Careers"],
   ["Business Analyst Intern, SEA", "Benefit Cosmetics (LVMH)", "Retail, FMCG & E-Commerce", "internship", "https://jobs.smartrecruiters.com/LVMH2/744000152861180-business-analyst-intern-sea", "on a current company listing for Dec 2026/Jan 2027 to Jun 2027", "LVMH Careers"],
+  ["Brand Events Executive (Training Provided - Entry Level)", "AuraTalentSG", "Hospitality, Tourism & Events", "first-job", "https://www.mycareersfuture.gov.sg/job/events/%F0%9F%AB%9F-brand-events-executive-%F0%9F%AB%9F-auratalentsg-9f3bdb5a8bdd6c2300d226c9f520ec42", "on 1 Dec 2026; closes 8 Dec 2026", "MyCareersFuture"],
+  ["Sales & Marketing Executive (Entry-Level)", "Growth Talent Recruit", "Marketing, Sales & Business", "first-job", "https://www.mycareersfuture.gov.sg/job/advertising/sales-marketing-executive-growth-talent-recruit-79de7a3a401bc233c2b589ed8bc0f2b7", "on 30 Nov 2026; closes 7 Dec 2026", "MyCareersFuture"],
   ["Algorithm Engineer – AIGC Post-Training (2027 Graduate)", "Shopee Singapore Private Limited", "Technology, AI & Data", "first-job", "https://sg.jobstreet.com/job/96066957", "on 25 Nov 2026", "JobStreet SG"],
   ["Treasury, MariBank (2027 Graduate)", "Monee SG Private Limited", "Banking, Finance, Insurance & Accounting", "first-job", "https://sg.jobstreet.com/job/95319605", "on 22 Nov 2026", "JobStreet SG"],
   ["Graduate Process Engineer", "Jacobs", "Engineering, Semiconductor & Manufacturing", "first-job", "https://sg.indeed.com/viewjob?jk=fc00b49b07dbdd8b", "on a current listing indexed 20 Nov 2026; applications close 28 Feb 2027", "Indeed Singapore"],
   ["OCBC Singapore Graduate Talent Programme 2027", "OCBC (Singapore)", "Banking, Finance, Insurance & Accounting", "first-job", "https://sg.jobstreet.com/job/96034891", "on 20 Nov 2026", "JobStreet SG"],
   ["Site Reliability Engineer, AI Platform (2027 Graduate)", "Shopee", "Technology, AI & Data", "first-job", "https://sg.indeed.com/viewjob?jk=3f635da8bed5729c", "on a current listing indexed 19 Nov 2026", "Indeed Singapore"],
   ["BW Group Graduate Programme - Future Leaders Programme 2027 (Singapore)", "BW Maritime Pte. Ltd.", "Maritime, Aviation & Transport", "first-job", "https://sg.jobstreet.com/job/95944524", "on 19 Nov 2026", "JobStreet SG"],
+  ["Operations Global Graduate Associates Programme - Singapore", "AstraZeneca", "Healthcare, Biomedical & Pharma", "first-job", "https://sg.indeed.com/viewjob?jk=3257d1212a77441e", "on 18 Nov 2026; closes 6 Dec 2026", "Indeed Singapore"],
   ["Graduate Engineer | Ground Engineering", "Arup Singapore Pte Ltd", "Built Environment, Real Estate & Facilities", "first-job", "https://sg.jobstreet.com/job/95928740", "on 17 Nov 2026", "JobStreet SG"],
   ["Audit - Graduate Associate 2027", "KPMG", "Banking, Finance, Insurance & Accounting", "first-job", "https://sg.indeed.com/viewjob?jk=088de2289a99af82", "on a current listing opened 14 Nov 2026", "Indeed Singapore"],
   ["Algorithm Engineer - Graduate (Global Payment) - 2027 Start", "ByteDance", "Technology, AI & Data", "first-job", "https://sg.indeed.com/viewjob?jk=754eeb856b1cdd51", "on a current listing indexed 13 Nov 2026", "Indeed Singapore"],
@@ -346,7 +358,7 @@ const featuredOpenings = [
   industry,
   stage,
   source,
-  checked: "30 Nov 2026",
+  checked: "4 Dec 2026",
   posted,
   url,
 }));
