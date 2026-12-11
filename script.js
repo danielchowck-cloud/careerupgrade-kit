@@ -304,10 +304,14 @@ const targetData = [
   ["Science, Research & Academia", "Research Assistant", "first-job", "Research design, writing, analysis, ethics"],
 ].map(([industry, role, stage, evidence]) => ({ industry, role, stage, evidence }));
 
-const marketUpdated = "7 Dec 2026";
+const marketUpdated = "11 Dec 2026";
 
 const featuredOpenings = [
+  ["[Keppel Internship Programme 2027] Intern, AI Platform (June - Dec 2027)", "Keppel Management Ltd.", "Technology, AI & Data", "internship", "https://sg.jobstreet.com/job/96194772", "on 8 Dec 2026", "JobStreet SG"],
   ["Cloud Site Reliability Engineer Intern (DCS), 2027 Start", "ByteDance Pte. Ltd.", "Technology, AI & Data", "internship", "https://sg.jobstreet.com/job/96318261", "on 7 Dec 2026", "JobStreet SG"],
+  ["2027 Apple Internship - Information Systems and Technology", "Apple", "Technology, AI & Data", "internship", "https://sg.jobstreet.com/job/95700938", "on 5 Dec 2026", "JobStreet SG"],
+  ["Summer Internship 2027 - Strategic Program Office", "Income Insurance Limited", "Banking, Finance, Insurance & Accounting", "internship", "https://sg.jobstreet.com/job/96229068", "on 4 Dec 2026", "JobStreet SG"],
+  ["Product Project Intern (TikTok-Local Services-Content Product-GEO) - 2027 Start", "TikTok Pte. Ltd.", "Technology, AI & Data", "internship", "https://sg.jobstreet.com/job/96257177", "on 4 Dec 2026", "JobStreet SG"],
   ["Operations Business Analyst Intern, Operations and Supply Chain (6-Month)", "Apple", "Supply Chain, Logistics & Operations", "internship", "https://sg.jobstreet.com/job/95694251", "on 6 Dec 2026", "JobStreet SG"],
   ["Legal Intern (Part-Time / Full-Time)", "Sumway Law Corporation", "Legal, Policy, Public Sector & ESG", "internship", "https://sg.jobstreet.com/job/96316386", "on 6 Dec 2026", "JobStreet SG"],
   ["Hardware Technology Intern, Singapore", "Apple", "Engineering, Semiconductor & Manufacturing", "internship", "https://sg.jobstreet.com/job/95694415", "on 5 Dec 2026", "JobStreet SG"],
@@ -317,13 +321,10 @@ const featuredOpenings = [
   ["Intern - Process Integration Engineering (Yield)", "Micron Semiconductor Asia Operations Pte Ltd", "Engineering, Semiconductor & Manufacturing", "internship", "https://sg.jobstreet.com/job/96292108", "on 5 Dec 2026", "JobStreet SG"],
   ["Marketing Intern", "CitySprouts Pte. Ltd.", "Marketing, Sales & Business", "internship", "https://www.mycareersfuture.gov.sg/job/advertising/marketing-intern-citysprouts-27895838cf46ca5ebebe507958dbd433", "on 3 Dec 2026; closes 2 Jan 2027", "MyCareersFuture"],
   ["Social Media Content Intern", "Bellow Pte Ltd", "Design, Media & Communications", "internship", "https://sg.indeed.com/viewjob?jk=f43828b2d97d123a", "on 3 Dec 2026", "Indeed Singapore"],
-  ["AI Video Content Creator Intern (YouTube)", "Pigeon Technologies Pte Ltd", "Design, Media & Communications", "internship", "https://sg.indeed.com/viewjob?jk=73ae0e2cb3212381", "on 3 Dec 2026", "Indeed Singapore"],
-  ["Customer Success Intern", "Farmio SG", "Food, Agritech & Consumer Services", "internship", "https://sg.indeed.com/viewjob?jk=521dbc36d692336f", "on 1 Dec 2026", "Indeed Singapore"],
   ["Marketing Intern (Social Media & Content Creation)", "Curate Kitchen Pte. Ltd.", "Food, Agritech & Consumer Services", "internship", "https://www.mycareersfuture.gov.sg/job/advertising/marketing-intern-curate-kitchen-a9f15ccf32389a91336739557b6a34c9", "on 30 Nov 2026; closes 30 Dec 2026", "MyCareersFuture"],
-  ["Machine Learning Engineer Intern (Computer Vision & AI)", "Cynapse Pte Ltd", "Technology, AI & Data", "internship", "https://sg.indeed.com/viewjob?jk=6d42520acf44e3b3", "on 17 Nov 2026 for a Mar 2027 intake", "Indeed Singapore"],
   ["Early Careers Project Intern (Early Careers) - 2027 Start", "ByteDance", "Human Resources, Admin & Education", "internship", "https://sg.indeed.com/viewjob?jk=4aefd289026b6a69", "on a current listing crawled 6 Dec 2026", "Indeed Singapore"],
-  ["Intern, Research & Impact", "NTUC First Campus", "Science, Research & Academia", "internship", "https://sg.indeed.com/viewjob?jk=1ca3e62f423fd9f0", "on a current listing for a Q1 2027 start", "Indeed Singapore"],
   ["Logistics Intern", "Schneider Electric", "Supply Chain, Logistics & Operations", "internship", "https://sg.indeed.com/viewjob?jk=4a4a974d892e3bb3", "on a current H1 2027 cohort listing", "Indeed Singapore"],
+  ["Backend Software Engineer Graduate (Global Payment) - Singapore 2027 Start", "ByteDance Pte. Ltd.", "Technology, AI & Data", "first-job", "https://sg.jobstreet.com/job/96336223", "on 9 Dec 2026", "JobStreet SG"],
   ["Siemens Graduate Program (SGP) – Automation Software Sales, APAC", "Siemens Digital Industries", "Marketing, Sales & Business", "first-job", "https://sg.jobstreet.com/job/95272025", "on 3 Dec 2026", "JobStreet SG"],
   ["Marketing Management Trainee", "Quartz Global Pte. Ltd.", "Marketing, Sales & Business", "first-job", "https://www.mycareersfuture.gov.sg/job/marketing/marketing-management-trainee-quartz-global-5768d4d71fe3ee619a8192d8ec4a7c91", "on 1 Dec 2026; closes 31 Dec 2026", "MyCareersFuture"],
   ["2027 Graduate Trainee (C&S_Process Management & Strategic Projects) - Singapore", "Lidl & Kaufland Asia Pte. Limited", "Retail, FMCG & E-Commerce", "first-job", "https://sg.jobstreet.com/job/96175365", "on 28 Nov 2026", "JobStreet SG"],
@@ -338,7 +339,7 @@ const featuredOpenings = [
   ["Audit - Graduate Associate 2027", "KPMG", "Banking, Finance, Insurance & Accounting", "first-job", "https://sg.indeed.com/viewjob?jk=088de2289a99af82", "on a current listing opened 14 Nov 2026", "Indeed Singapore"],
   ["Algorithm Engineer - Graduate (Global Payment) - 2027 Start", "ByteDance", "Technology, AI & Data", "first-job", "https://sg.indeed.com/viewjob?jk=754eeb856b1cdd51", "on a current listing indexed 13 Nov 2026", "Indeed Singapore"],
   ["Business Analyst, Monee (2027 Graduate)", "Monee SG Private Limited", "Technology, AI & Data", "first-job", "https://sg.jobstreet.com/job/95319822", "on a current listing checked 7 Dec 2026", "JobStreet SG"],
-  ["Business Analyst – Data & AI (Graduate Development Programme)", "HR SG Pte. Ltd.", "Technology, AI & Data", "first-job", "https://www.mycareersfuture.gov.sg/job/others/business-analyst-%E2%80%93-data-ai-hr-sg-dd14d8a557a678521e2835b9d4378f61", "on 12 Nov 2026; closes 12 Dec 2026", "MyCareersFuture"],
+  ["Shell Graduate Programme 2027 - Singapore", "Shell Singapore Pte Ltd", "Energy, Utilities & Sustainability", "first-job", "https://sg.jobstreet.com/job/94110428", "on a current 2027 programme listing checked 11 Dec 2026", "JobStreet SG"],
   ["Financial Markets (Sales) Graduate Programme Singapore 2027", "Standard Chartered Bank", "Banking, Finance, Insurance & Accounting", "first-job", "https://jobs.standardchartered.com/job/Singapore-Financial-Markets-%28Sales%29-Graduate-Programme-Singapore-2027/60453-en_GB/", "on 11 Nov 2026; closes 31 Dec 2026", "Standard Chartered Careers"],
   ["AML Operation Analyst Graduate (Global Payment) - 2027 Start", "ByteDance Pte. Ltd.", "Banking, Finance, Insurance & Accounting", "first-job", "https://sg.jobstreet.com/job/95806468", "on 11 Nov 2026", "JobStreet SG"],
   ["2027 Singapore S&T Graduate", "Standard Chartered Bank", "Professional Services, Consulting & Advisory", "first-job", "https://sg.indeed.com/viewjob?jk=7e30ff436c712c41", "on a current listing opened 10 Nov 2026; closes 31 Jan 2027", "Indeed Singapore"],
@@ -349,7 +350,7 @@ const featuredOpenings = [
   industry,
   stage,
   source,
-  checked: "7 Dec 2026",
+  checked: "11 Dec 2026",
   posted,
   url,
 }));
