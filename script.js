@@ -304,9 +304,10 @@ const targetData = [
   ["Science, Research & Academia", "Research Assistant", "first-job", "Research design, writing, analysis, ethics"],
 ].map(([industry, role, stage, evidence]) => ({ industry, role, stage, evidence }));
 
-const marketUpdated = "14 Dec 2026";
+const marketUpdated = "18 Dec 2026";
 
 const featuredOpenings = [
+  ["Tax - Tax Reimagined | Off-Cycle Internship (Jul 2027 to Dec 2027)", "KPMG Singapore", "Banking, Finance, Insurance & Accounting", "internship", "https://sg.indeed.com/viewjob?jk=2bddcf2ee21e06f4", "applications opened 16 Dec 2026", "Indeed Singapore"],
   ["Product Management - Project Intern (Global Payment) - 2027 Start", "ByteDance Pte. Ltd.", "Technology, AI & Data", "internship", "https://sg.jobstreet.com/job/96386152", "on 13 Dec 2026", "JobStreet SG"],
   ["Financial Services Project Intern (Global Payment) - 2027 Start", "ByteDance Pte. Ltd.", "Banking, Finance, Insurance & Accounting", "internship", "https://sg.jobstreet.com/job/96391416", "on 13 Dec 2026", "JobStreet SG"],
   ["Intern - Talent Acquisition", "NTUC FairPrice", "Human Resources, Admin & Education", "internship", "https://sg.jobstreet.com/job/96384560", "on 13 Dec 2026", "JobStreet SG"],
@@ -320,8 +321,12 @@ const featuredOpenings = [
   ["2027 APAC Long Internship Programme - Global Markets, Singapore", "BNP Paribas", "Banking, Finance, Insurance & Accounting", "internship", "https://sg.indeed.com/viewjob?jk=edc75488701754e2", "on a current rolling listing", "Indeed Singapore"],
   ["Data Analytics Intern", "YouTrip", "Technology, AI & Data", "internship", "https://sg.indeed.com/viewjob?jk=75601acdfaca3ebc", "on a current listing", "Indeed Singapore"],
   ["Business Analysis Intern - YTP Program", "Deutsche Bank", "Professional Services, Consulting & Advisory", "internship", "https://sg.indeed.com/viewjob?jk=2157ad715048c152", "on a current listing", "Indeed Singapore"],
+  ["Logistics Intern", "Schneider Electric", "Supply Chain, Logistics & Operations", "internship", "https://sg.indeed.com/viewjob?jk=4a4a974d892e3bb3", "on a current H1 2027 cohort listing", "Indeed Singapore"],
+  ["Early Careers Project Intern (Early Careers) - 2027 Start", "ByteDance", "Human Resources, Admin & Education", "internship", "https://sg.indeed.com/viewjob?jk=4aefd289026b6a69", "on a current listing", "Indeed Singapore"],
   ["Marketing Intern", "CitySprouts Pte. Ltd.", "Marketing, Sales & Business", "internship", "https://www.mycareersfuture.gov.sg/job/advertising/marketing-intern-citysprouts-27895838cf46ca5ebebe507958dbd433", "on 3 Dec 2026; closes 2 Jan 2027", "MyCareersFuture"],
+  ["Engineering Internship (Engineer)", "D-Team Engineering Pte. Ltd.", "Built Environment, Real Estate & Facilities", "internship", "https://www.mycareersfuture.gov.sg/job/d29a2ecd7beb2df8ec1552dbbd053770", "on 3 Dec 2026; closes 2 Jan 2027", "MyCareersFuture"],
   ["Marketing Intern (Social Media & Content Creation)", "Curate Kitchen Pte. Ltd.", "Food, Agritech & Consumer Services", "internship", "https://www.mycareersfuture.gov.sg/job/advertising/marketing-intern-curate-kitchen-a9f15ccf32389a91336739557b6a34c9", "on 30 Nov 2026; closes 30 Dec 2026", "MyCareersFuture"],
+  ["Singapore Development Graduate Programme", "Trafigura", "Supply Chain, Logistics & Operations", "first-job", "https://trafigura.wd3.myworkdayjobs.com/TrafiguraCareerSite/job/Singapore-Singapore/Singapore-Development-Graduate-Programme_R-019196", "on 16 Dec 2026", "Trafigura Careers"],
   ["Backend Software Engineer Graduate (Global Payment) - Singapore 2027 Start", "ByteDance Pte. Ltd.", "Technology, AI & Data", "first-job", "https://sg.jobstreet.com/job/96336223", "on 12 Dec 2026", "JobStreet SG"],
   ["Explore Programme - Graduate Associate 2027", "KPMG Singapore", "Professional Services, Consulting & Advisory", "first-job", "https://careers.kpmg.com.sg/job/Explore-Programme-Graduate-Associate-2027/58852044/", "applications opened 8 Dec 2026", "KPMG Careers"],
   ["Consulting, Risk & Regulatory Advisory | Graduate Associate 2027", "KPMG Singapore", "Professional Services, Consulting & Advisory", "first-job", "https://sg.indeed.com/viewjob?jk=e089a4a2853bdbba", "applications opened 5 Dec 2026", "Indeed Singapore"],
@@ -332,6 +337,9 @@ const featuredOpenings = [
   ["BW Group Graduate Programme - Future Leaders Programme 2027 (Singapore)", "BW Maritime Pte. Ltd.", "Maritime, Aviation & Transport", "first-job", "https://sg.jobstreet.com/job/95944524", "on a current listing checked 14 Dec 2026", "JobStreet SG"],
   ["Graduate Process Engineer", "Jacobs", "Engineering, Semiconductor & Manufacturing", "first-job", "https://sg.indeed.com/viewjob?jk=fc00b49b07dbdd8b", "on a current listing; applications close 28 Feb 2027", "Indeed Singapore"],
   ["Financial Markets (Sales) Graduate Programme Singapore 2027", "Standard Chartered Bank", "Banking, Finance, Insurance & Accounting", "first-job", "https://jobs.standardchartered.com/job/Singapore-Financial-Markets-%28Sales%29-Graduate-Programme-Singapore-2027/60453-en_GB/", "on a current listing; closes 31 Dec 2026", "Standard Chartered Careers"],
+  ["Management Associate Program - Commercial Track", "ShopBack", "Marketing, Sales & Business", "first-job", "https://jobs.lever.co/shopback-2/2b43b2a2-b308-48c6-9365-8d2496a7c129", "on a current listing for the Feb 2027 cohort", "ShopBack Careers"],
+  ["ASPIRE Future Leaders Programme 2027", "Prudential", "Banking, Finance, Insurance & Accounting", "first-job", "https://prudential.wd3.myworkdayjobs.com/en-US/prudential/job/ASPIRE-Future-Leaders-Programme-2027_26090484", "on a current listing; closes 31 Dec 2026", "Prudential Careers"],
+  ["Graduate Analyst Program 2027, Risk Management (Risk Infrastructure)", "Mizuho", "Banking, Finance, Insurance & Accounting", "first-job", "https://mizuhogroup.wd102.myworkdayjobs.com/en-US/External/job/Singapore/Graduate-Analyst-Program-2027--Risk-Management--Risk-Infrastructure-_JR100499", "on a current listing", "Mizuho Careers"],
   ["Marketing Management Trainee", "Quartz Global Pte. Ltd.", "Marketing, Sales & Business", "first-job", "https://www.mycareersfuture.gov.sg/job/marketing/marketing-management-trainee-quartz-global-5768d4d71fe3ee619a8192d8ec4a7c91", "on 1 Dec 2026; closes 31 Dec 2026", "MyCareersFuture"],
   ["Shell Graduate Programme 2027 - Singapore", "Shell Singapore Pte Ltd", "Energy, Utilities & Sustainability", "first-job", "https://sg.jobstreet.com/job/94110428", "on a current programme listing checked 14 Dec 2026", "JobStreet SG"],
 ].map(([title, company, industry, stage, url, posted, source]) => ({
@@ -340,7 +348,7 @@ const featuredOpenings = [
   industry,
   stage,
   source,
-  checked: "14 Dec 2026",
+  checked: "18 Dec 2026",
   posted,
   url,
 }));
